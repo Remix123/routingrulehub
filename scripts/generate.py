@@ -44,6 +44,7 @@ SHADOWROCKET_DNS_KEYS = {
 APPLE_LS_SKIP_PROXY = "*.ls.apple.com"
 APPLE_INTELLIGENCE_HOST = "gspe1-ssl.ls.apple.com"
 APPLE_MAPS_HOST = "gspe19-cn-ssl.ls.apple.com"
+APPLE_BAG_DIRECT_RULE = "DOMAIN,bag.itunes.apple.com,DIRECT"
 AUBORAY_AI_RULE_SET = (
     "RULE-SET,https://raw.githubusercontent.com/auboray-cloud/"
     "shadowrocket-config/main/rules/AI.list,PROXY"
@@ -172,6 +173,7 @@ def shadowrocket_apple_intelligence_profile(
     required_rules = {
         f"DOMAIN,{APPLE_INTELLIGENCE_HOST},PROXY".casefold(),
         f"DOMAIN,{APPLE_MAPS_HOST},DIRECT".casefold(),
+        APPLE_BAG_DIRECT_RULE.casefold(),
     }
     rule_start = next(
         (index for index, line in enumerate(profile.splitlines()) if line.strip().lower() == "[rule]"),
@@ -396,6 +398,7 @@ def merge_apple_intelligence_rules(
     protected = {
         normalized_rule_key(f"DOMAIN,{APPLE_INTELLIGENCE_HOST},PROXY"),
         normalized_rule_key(f"DOMAIN,{APPLE_MAPS_HOST},DIRECT"),
+        normalized_rule_key(APPLE_BAG_DIRECT_RULE),
         normalized_rule_key("DOMAIN-SUFFIX,ts.net,TAILSCALE"),
         normalized_rule_key("IP-CIDR,100.64.0.0/10,TAILSCALE,no-resolve"),
     }

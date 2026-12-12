@@ -1,8 +1,8 @@
 {
   "profile": "sr_cnip",
   "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_cnip.conf",
-  "source_build_time_utc": "UTC 2026-12-10 23:03:07",
-  "source_sha256": "54e166f23d364191300a39adb698b9d4b1b3819be289a1b309ec35399e45012b",
+  "source_build_time_utc": "UTC 2026-12-11 23:03:04",
+  "source_sha256": "9b0cc1d333edbe8ccbb051a67d7f8fda308216ecf0843b090af18d4c4ef3377c",
   "source_active_rule_count": 392,
   "proxy_rule_count": 390,
   "direct_rule_count": 1,

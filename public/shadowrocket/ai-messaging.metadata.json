@@ -1,15 +1,15 @@
 {
   "name": "Messaging and International AI",
   "pages_url": "https://remix123.github.io/routingrulehub/shadowrocket/ai-messaging.list",
-  "rule_count": 297,
-  "source_rule_count": 297,
+  "rule_count": 298,
+  "source_rule_count": 298,
   "exact_duplicates_removed": 0,
   "subsumed_rules_removed": 0,
   "counts": {
     "whatsapp_domain_rules": 11,
     "telegram_domain_rules": 22,
     "telegram_ip_rules": 14,
-    "international_ai_source_rules": 250
+    "international_ai_source_rules": 251
   },
   "sources": {
     "whatsapp_domains": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/whatsapp",
@@ -20,7 +20,7 @@
   "source_sha256": {
     "whatsapp": "62def09a533350c9e5259d1d498ed1da1689ff174f436f51c065260f21f037d2",
     "telegram": "a6b666786b168ceb6135b13352adb54dba133bb73fb063e9ebc571887deff131",
-    "ai_global": "4aff4de371d5b53a4adb40069825c266af2c219699ee85016e5c8a48b56a10a3",
+    "ai_global": "85cc764a9b6cf03387b5c8b60f3206b70daee368af71746a97b8e1e55d7e66fb",
     "telegram_cidrs": "3ecd072cedf72eceee6961b18a51e37f905d5ce4a656a5d24cf5fea63e6ec651"
   },
   "lossy_conversions": [
